@@ -1,0 +1,76 @@
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.hero h1 {
+  font-size: 2.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: #f8f8f8;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.card p {
+  font-size: 1.1rem;
+  margin-bottom: 1.25rem;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.4em;
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: #1a1a1a;
+  color: white;
+  cursor: pointer;
+  margin: 0 0.4rem;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #333;
+}
+
+button.secondary {
+  background-color: transparent;
+  color: #1a1a1a;
+  border: 1px solid #ccc;
+}
+
+button.secondary:hover {
+  background-color: #eee;
+}
+
+footer {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+footer code {
+  background: #f0f0f0;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+}
+
+@media (prefers-color-scheme: dark) {
+  body { background: #1a1a1a; color: #f0f0f0; }
+  .subtitle { color: #aaa; }
+  .card { background: #2a2a2a; }
+  button.secondary { color: #f0f0f0; border-color: #444; }
+  button.secondary:hover { background-color: #333; }
+  footer code { background: #2a2a2a; }
+}
